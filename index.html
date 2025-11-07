@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocolos Modernos y Medios de Transmisión</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p>Nombre:Diego Sosa</p>
+    <p>CI:30887624</p>
+    <header>
+        <h1>Materia: Teleprocesos</h1>
+        <h1>Protocolos Modernos y Medios de Transmisión</h1>
+    </header>
+    
+    <div class="container">
+        <aside class="table-of-contents">
+            <h2 class="toc-title">Índice</h2>
+            <ul class="toc-list">
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#protocolos-modernos">Protocolos Modernos</a>
+                    <ul class="toc-list">
+                        <li class="sub-item"><a href="#capa-aplicacion">Capa de Aplicación</a></li>
+                        <li class="sub-item"><a href="#capa-transporte">Capa de Transporte</a></li>
+                        <li class="sub-item"><a href="#capa-red">Capa de Red</a></li>
+                    </ul>
+                </li>
+                <li><a href="#medios-transmision">Medios de Transmisión</a>
+                    <ul class="toc-list">
+                        <li class="sub-item"><a href="#medios-cableados">Medios Cableados</a></li>
+                        <li class="sub-item"><a href="#medios-inalambricos">Medios Inalámbricos</a></li>
+                    </ul>
+                </li>
+                <li><a href="#comparacion">Comparación Tecnológica</a></li>
+                <li><a href="#tendencias">Tendencias Futuras</a></li>
+            </ul>
+        </aside>
+        
+        <main class="content">
+            <section id="introduccion">
+                <h2>Introducción</h2>
+                <p>En la era digital actual, la evolución de los protocolos de comunicación y los medios de transmisión ha sido fundamental para soportar la creciente demanda de conectividad, velocidad y confiabilidad. Este informe analiza los protocolos modernos, los medios de transmisión más avanzados y realiza una comparación con tecnologías anteriores para comprender el progreso alcanzado.</p>
+                <p>La transformación digital ha impulsado el desarrollo de soluciones más eficientes, seguras y escalables, adaptadas a entornos como IoT, computación en la nube y comunicaciones móviles de última generación.</p>
+            </section>
+            
+            <section id="protocolos-modernos">
+                <h2>Protocolos Modernos de Red</h2>
+                <p>Los protocolos definen las reglas para la comunicación en redes. Los más relevantes en la actualidad se organizan por capas del modelo OSI:</p>
+                
+                <div id="capa-aplicacion">
+                    <h3>Capa de Aplicación</h3>
+                    <div class="protocol-grid">
+                        <div class="protocol-card">
+                            <h4>HTTP/3</h4>
+                            <div class="protocol-type">Protocolo Web</div>
+                            <p>Basado en QUIC (sobre UDP), reduce la latencia y mejora la seguridad con cifrado integrado. Elimina el "head-of-line blocking" multiplexando flujos independientes.</p>
+                            <p><strong>Uso:</strong> Navegación web, APIs RESTful.</p>
+                        </div>
+                        
+                        <div class="protocol-card">
+                            <h4>MQTT</h4>
+                            <div class="protocol-type">Protocolo IoT</div>
+                            <p>Protocolo ligero para IoT que utiliza modelo publish/subscribe. Diseñado para bajo consumo de energía, ideal para dispositivos con recursos limitados.</p>
+                            <p><strong>Ventaja:</strong> Eficiencia energética y bajo ancho de banda.</p>
+                        </div>
+                        
+                        <div class="protocol-card">
+                            <h4>gRPC</h4>
+                            <div class="protocol-type">Protocolo de Servicios</div>
+                            <p>Desarrollado por Google, utiliza HTTP/2 y Protocol Buffers para comunicación eficiente entre microservicios.</p>
+                            <p><strong>Ventaja:</strong> Alta velocidad y soporte para streaming bidireccional.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="capa-transporte">
+                    <h3>Capa de Transporte</h3>
+                    <div class="protocol-grid">
+                        <div class="protocol-card">
+                            <h4>QUIC</h4>
+                            <div class="protocol-type">Protocolo de Transporte</div>
+                            <p>Protocolo moderno (base de HTTP/3) que combina funciones de TCP y TLS, reduciendo el handshake inicial.</p>
+                            <p><strong>Ventaja:</strong> Resiliente a cambios de red (ej.: switching entre WiFi y 4G).</p>
+                        </div>
+                        
+                        <div class="protocol-card">
+                            <h4>TCP BBR</h4>
+                            <div class="protocol-type">Algoritmo de Congestión</div>
+                            <p>Algoritmo de control de congestión desarrollado por Google que optimiza el throughput y reduce la latencia.</p>
+                            <p><strong>Ventaja:</strong> Mejor aprovechamiento del ancho de disponible.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="capa-red">
+                    <h3>Capa de Red</h3>
+                    <div class="protocol-grid">
+                        <div class="protocol-card">
+                            <h4>IPv6</h4>
+                            <div class="protocol-type">Protocolo de Internet</div>
+                            <p>Reemplaza a IPv4, ofrece direcciones casi ilimitadas (128 bits) y mejor seguridad (IPsec integrado).</p>
+                            <p><strong>Desafío:</strong> Adopción gradual por necesidad de actualizar infraestructura.</p>
+                        </div>
+                        
+                        <div class="protocol-card">
+                            <h4>Segment Routing (SRv6)</h4>
+                            <div class="protocol-type">Protocolo de Enrutamiento</div>
+                            <p>Mejora la flexibilidad en redes definidas por software (SDN), permitiendo control granular del tráfico.</p>
+                            <p><strong>Ventaja:</strong> Mayor control y automatización en redes complejas.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="medios-transmision">
+                <h2>Medios de Transmisión</h2>
+                <p>Los medios de transmisión constituyen el canal físico o lógico a través del cual se transmiten los datos entre dispositivos.</p>
+                
+                <div id="medios-cableados" class="media-section">
+                    <h3>Medios Cableados</h3>
+                    
+                    <div class="media-card">
+                        <h4>Fibra Óptica</h4>
+                        <p><strong>Tecnología:</strong> FTTH (Fiber to the Home), PON (Passive Optical Network).</p>
+                        <p><strong>Ventajas:</strong> Ancho de banda ultra alto (hasta 10 Gbps), baja atenuación, inmunidad a interferencias electromagnéticas.</p>
+                        <p><strong>Uso:</strong> Backbones de red, conexiones residenciales de alta velocidad e infraestructura para 5G.</p>
+                    </div>
+                    
+                    <div class="media-card">
+                        <h4>Cobre Avanzado</h4>
+                        <p><strong>Tecnología:</strong> G.fast, que logra hasta 1 Gbps en distancias cortas (&lt;100 m).</p>
+                        <p><strong>Ventaja:</strong> Reutiliza infraestructura existente de cobre, reduciendo costos de implementación.</p>
+                    </div>
+                    
+                    <div class="media-card">
+                        <h4>Cableado Estructurado (Categoría 6A/7/8)</h4>
+                        <p><strong>Especificaciones:</strong> Cat 8 soporta 40 Gbps hasta 30 m, principalmente usado en centros de datos y entornos empresariales que requieren alto rendimiento.</p>
+                    </div>
+                </div>
+                
+                <div id="medios-inalambricos" class="media-section">
+                    <h3>Medios Inalámbricos</h3>
+                    
+                    <div class="media-card">
+                        <h4>Wi-Fi 6/6E (802.11ax)</h4>
+                        <p><strong>Mejoras:</strong> OFDMA para manejar múltiples dispositivos simultáneamente, BSS Coloring para reducir interferencias, operación en bandas de 2.4, 5 y 6 GHz.</p>
+                        <p><strong>Ventaja:</strong> Eficiencia en entornos densos (ej.: estadios, oficinas con muchos dispositivos conectados).</p>
+                    </div>
+                    
+                    <div class="media-card">
+                        <h4>5G NR (New Radio)</h4>
+                        <p><strong>Bandas:</strong> Sub-6 GHz (mejor cobertura) y mmWave (velocidades &gt;1 Gbps).</p>
+                        <p><strong>Casos de uso:</strong> Vehículos autónomos, telemedicina, fábricas inteligentes y realidad aumentada.</p>
+                    </div>
+                    
+                    <div class="media-card">
+                        <h4>Li-Fi</h4>
+                        <p><strong>Tecnología:</strong> Usa luz visible para transmisión de datos (hasta 224 Gbps en laboratorio).</p>
+                        <p><strong>Ventaja:</strong> Seguridad (la señal no atraviesa paredes), baja latencia y no interfiere con señales de radio.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="comparacion">
+                <h2>Comparación con Tecnologías Actuales y Antiguas</h2>
+                <p>La siguiente tabla muestra una comparación detallada entre tecnologías antiguas y modernas en diferentes parámetros críticos:</p>
+                
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Parámetro</th>
+                            <th>Tecnología Antigua</th>
+                            <th>Tecnología Moderna</th>
+                            <th>Ventajas Modernas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Velocidad</strong></td>
+                            <td>Ethernet 10 Mbps (Coaxial)</td>
+                            <td>Fibra Óptica (10-100 Gbps)</td>
+                            <td>Mayor capacidad para datos masivos (4K/8K, realidad virtual)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Latencia</strong></td>
+                            <td>TCP clásico (50-100 ms)</td>
+                            <td>QUIC/5G (&lt;10 ms)</td>
+                            <td>Ideal para aplicaciones en tiempo real (juegos, videoconferencias)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Escalabilidad</strong></td>
+                            <td>IPv4 (4.300M direcciones)</td>
+                            <td>IPv6 (3.4×10³⁸ direcciones)</td>
+                            <td>Soporta IoT masivo (miles de millones de dispositivos)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Seguridad</strong></td>
+                            <td>WEP (Wi-Fi antiguo)</td>
+                            <td>WPA3/QUIC con TLS 1.3</td>
+                            <td>Cifrado robusto y autenticación mejorada</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Flexibilidad</strong></td>
+                            <td>Redes estáticas (MPLS)</td>
+                            <td>SDN/NFV</td>
+                            <td>Configuración dinámica y automatización</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Consumo Energético</strong></td>
+                            <td>4G (alta potencia en dispositivos)</td>
+                            <td>5G/NB-IoT</td>
+                            <td>Eficiencia energética para dispositivos IoT de larga duración</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="highlight">
+                    <h3>Análisis Comparativo</h3>
+                    <p>Las tecnologías modernas no solo ofrecen mejoras cuantitativas (velocidad, capacidad) sino también cualitativas (seguridad integrada, eficiencia energética, flexibilidad). La transición de arquitecturas rígidas a soluciones definidas por software permite una adaptación más rápida a los cambiantes requisitos del mercado.</p>
+                </div>
+            </section>
+            
+            <section id="tendencias">
+                <h2>Tendencias Futuras</h2>
+                <p>El panorama tecnológico continúa evolucionando hacia soluciones más integradas y eficientes:</p>
+                
+                <div class="protocol-grid">
+                    <div class="protocol-card">
+                        <h4>Redes 6G</h4>
+                        <p>Se esperan para 2030, con velocidades de terabit, integración de inteligencia artificial nativa y cobertura global mediante constelaciones de satélites.</p>
+                    </div>
+                    
+                    <div class="protocol-card">
+                        <h4>Quantum Networking</h4>
+                        <p>Comunicación inmune a interceptación usando entrelazamiento cuántico, proporcionando niveles de seguridad sin precedentes.</p>
+                    </div>
+                    
+                    <div class="protocol-card">
+                        <h4>Wi-Fi 7 (802.11be)</h4>
+                        <p>Canales de 320 MHz y Multi-Link Operation (MLO) para agregar enlaces, duplicando efectivamente el throughput disponible.</p>
+                    </div>
+                </div>
+            </section>
+            
+
+        </main>
+    </div>
+    
+    <footer>
+    </footer>
+
+    <script>
+        // Script para el índice dinámico
+        document.addEventListener('DOMContentLoaded', function() {
+            // Resaltar sección activa en el índice
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.toc-list a');
+            
+            // Función para actualizar el índice activo
+            function updateActiveNav() {
+                let currentSection = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop - 100;
+                    const sectionHeight = section.clientHeight;
+                    if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                        currentSection = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').substring(1) === currentSection) {
+                        link.classList.add('active');
+                        link.style.backgroundColor = '#3498db';
+                        link.style.color = 'white';
+                    } else {
+                        link.style.backgroundColor = '';
+                        link.style.color = '';
+                    }
+                });
+            }
+            
+            // Actualizar al cargar y al hacer scroll
+            window.addEventListener('scroll', updateActiveNav);
+            updateActiveNav();
+            
+            // Smooth scroll para los enlaces del índice
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetSection = document.getElementById(targetId);
+                    
+                    window.scrollTo({
+                        top: targetSection.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
